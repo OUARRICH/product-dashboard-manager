@@ -1,0 +1,10 @@
+<div [style.border]="product?.inStock ? '1px solid green' : '1px solid red'">
+  <div class="product-image">
+    <img [src]="product?.imageUrl" [alt]="product?.name" />
+  </div>
+  <h2>{{ product?.name }}</h2>
+  <h3>{{ product?.price | currency:product?.currency:'symbol':'1.2-2' }}</h3>
+  <p>{{ product?.rating }} / 5.0</p>
+  <p>{{ product?.category }}</p>
+  <p>{{ product?.description }}</p>
+</div>
